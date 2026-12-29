@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "payout-drill"
+version = "0.1.0"
+description = "A practice payment company with made-up money: three ways one payout leaves twice, and what stops each"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "terminalstate" }]
+
+[project.scripts]
+payout-drill = "payout_drill.__main__:main"
+
+[tool.setuptools]
+packages = ["payout_drill"]
